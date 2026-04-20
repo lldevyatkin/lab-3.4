@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+#add-contact-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+#add-contact-btn:hover {
+    background: #45a049;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#search-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+#search-btn,
+#show-all-btn {
+    background: #2196F3;
+    color: white;
+}
+
+#search-btn:hover,
+#show-all-btn:hover {
+    background: #0b7dda;
+}
+
+#clear-all-btn {
+    background: #f44336;
+    color: white;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+#clear-all-btn:hover {
+    background: #da190b;
+}
+
+#contact-counter {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+}
+
+#contacts-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    border-left: 4px solid #4CAF50;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.contact-phone {
+    color: #666;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.contact-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.delete-btn {
+    background: #f44336;
+    color: white;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background: #da190b;
+}
+
+.hidden {
+    display: none;
+}
